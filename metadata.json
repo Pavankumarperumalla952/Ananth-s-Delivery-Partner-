@@ -1,0 +1,6 @@
+{
+  "name": "Ananth Mart Delivery Partner",
+  "description": "Delivery partner workspace and mobile companion app for managing assigned Ananth Mart orders, live routes, customer calls, and delivery history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
